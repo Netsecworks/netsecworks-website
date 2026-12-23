@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b16">
+<title>Network Access Control & Identity Solutions | NetSecWorks</title>
+<meta name="description" content="Explore network access control capabilities from NetSecWorks using Cisco ISE and Ivanti NAC to help organisations manage device and user access to networks.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://netsecworks.com/network-access-control.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Network Access Control & Identity Solutions | NetSecWorks">
+<meta property="og:description" content="Explore network access control capabilities from NetSecWorks using Cisco ISE and Ivanti NAC to help organisations manage device and user access to networks.">
+<meta property="og:url" content="https://netsecworks.com/network-access-control.html">
+<meta property="og:image" content="https://netsecworks.com/netsecworks-logo.png">
+<link rel="icon" type="image/png" href="/netsecworks-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b16;--panel:#0d192b;--panel2:#102238;--ink:#eef5ff;--muted:#a7b8ce;--blue:#48b8ff;--cyan:#62ead8;--line:rgba(166,199,232,.15);--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(7,11,22,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand img{display:block;height:54px;width:auto;max-width:270px;object-fit:contain}.links{display:flex;align-items:center;gap:25px;color:#c5d3e5;font-size:13px}.links a:hover,.footer-links a:hover{color:var(--cyan)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:8px;padding:12px 18px;font-weight:700;font-size:13px}.nav-cta,.btn-primary{background:linear-gradient(110deg,#3daeff,#53d9d2);color:#061321}.menu{display:none;background:transparent;border:1px solid var(--line);color:var(--ink);padding:8px 11px;border-radius:7px;font-size:20px}
+.hero{padding:94px 0 75px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:540px;height:540px;right:-180px;top:-150px;border-radius:50%;background:radial-gradient(circle,rgba(57,180,255,.16),transparent 68%);pointer-events:none}
+.eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:2.1px;text-transform:uppercase}.hero h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(42px,6vw,70px);line-height:1.07;letter-spacing:-2.8px;max-width:900px;margin:20px 0}.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:760px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn-secondary{border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.018);padding:18px 0}.band-inner{display:flex;gap:12px;align-items:center;flex-wrap:wrap;color:#c8d6e8;font-size:12px}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:#b9cce2}
+section.content{padding:75px 0}.section-head{max-width:760px;margin-bottom:30px}.section-head h2,.cta h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(28px,4vw,43px);line-height:1.13;letter-spacing:-1.5px;margin:12px 0}.section-head p,.copy{color:var(--muted);max-width:780px}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(16,34,56,.86),rgba(10,22,38,.9));border:1px solid var(--line);border-radius:14px;padding:24px}.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}.num{color:var(--cyan);font-size:11px;letter-spacing:1.5px;font-weight:800;margin-bottom:13px}
+.tech{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.tech span{padding:9px 13px;border:1px solid rgba(98,234,216,.22);background:rgba(98,234,216,.05);border-radius:8px;font-size:13px;color:#dcecff}
+.cta{margin:10px auto 80px;background:linear-gradient(120deg,rgba(50,148,220,.16),rgba(65,220,200,.08));border:1px solid var(--line);border-radius:18px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:24px}.cta p{color:var(--muted);margin-bottom:0}.footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a{color:#aebed2}
+@media(max-width:780px){.links{display:none}.menu{display:block}.nav{height:76px}.brand img{height:46px;max-width:230px}.hero{padding:70px 0 55px}.cards{grid-template-columns:1fr}.cta{align-items:flex-start;flex-direction:column;padding:26px}.footer-inner{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Service",
+  "name":"Network Access Control & Identity Solutions",
+  "provider":{"@type":"Organization","name":"NetSecWorks Solutions","url":"https://netsecworks.com/"},
+  "url":"https://netsecworks.com/network-access-control.html",
+  "description":"Explore network access control capabilities from NetSecWorks using Cisco ISE and Ivanti NAC to help organisations manage device and user access to networks."
+}
+</script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="/" aria-label="NetSecWorks Solutions home"><img src="/netsecworks-logo.png" alt="NetSecWorks Solutions"></a>
+<nav class="links" aria-label="Main navigation">
+<a href="/">Home</a><a href="/#services">All services</a><a href="/#about">About</a><a href="/#contact">Contact</a>
+</nav>
+<a class="nav-cta" href="/#contact">Talk to an expert ↗</a>
+<button class="menu" aria-label="Open navigation" aria-expanded="false" onclick="const n=document.getElementById('mobile-links');const o=n.hidden;n.hidden=!o;this.setAttribute('aria-expanded',String(o))">☰</button>
+</div>
+<nav id="mobile-links" class="wrap" hidden style="padding:0 0 18px;display:flex;gap:18px;flex-wrap:wrap;font-size:13px"><a href="/">Home</a><a href="/#services">All services</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">NETWORK • SECURITY • CLOUD &nbsp; / &nbsp; ACCESS & NETWORK CONTROL / 04</div>
+<h1>Bring greater control to <em>network access.</em></h1>
+<p>Create a more structured approach to who and what connects to your network, based on your access policies and operating environment.</p>
+<div class="actions"><a class="btn btn-primary" href="/#contact">Request a consultation ↗</a><a class="btn btn-secondary" href="/#services">Explore all services ↓</a></div>
+</div></section>
+<div class="band"><div class="wrap band-inner"><strong>Technology portfolio</strong><span>Cisco ISE</span><span>Ivanti NAC</span></div></div>
+<section class="content"><div class="wrap">
+<div class="section-head"><div class="eyebrow">OVERVIEW</div><h2>Practical solutions for your environment.</h2><p>As users, devices and locations multiply, organisations need visibility and control over network access. NetSecWorks helps discuss network access control requirements and solution options using technologies in its current portfolio.</p></div>
+<div class="cards"><article class="card"><div class="num">CAPABILITY 01</div><h3>NAC requirement assessment</h3><p>Understand access requirements across users, endpoints, locations and network segments.</p></article><article class="card"><div class="num">CAPABILITY 02</div><h3>Policy and access design</h3><p>Discuss access policy objectives and how they relate to your network architecture.</p></article><article class="card"><div class="num">CAPABILITY 03</div><h3>Platform alignment</h3><p>Explore Cisco ISE and Ivanti NAC in the context of your existing infrastructure.</p></article><article class="card"><div class="num">CAPABILITY 04</div><h3>Implementation planning</h3><p>Define dependencies, integration considerations and a practical delivery scope.</p></article></div>
+</div></section>
+<section class="content" style="background:rgba(255,255,255,.018);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<div class="section-head"><div class="eyebrow">WHERE WE CAN HELP</div><h2>Common requirements we can discuss.</h2></div>
+<div class="cards"><article class="card"><h3>Wired and wireless access control</h3><p>Discuss your requirements with our team and define a practical scope for your environment.</p></article><article class="card"><h3>Endpoint visibility requirements</h3><p>Discuss your requirements with our team and define a practical scope for your environment.</p></article><article class="card"><h3>Guest and contractor access planning</h3><p>Discuss your requirements with our team and define a practical scope for your environment.</p></article><article class="card"><h3>Network access policy modernisation</h3><p>Discuss your requirements with our team and define a practical scope for your environment.</p></article></div>
+<p class="copy" style="font-size:12px;margin-top:20px">Capabilities and integrations depend on the selected platform, licensing and the customer's existing environment.</p>
+</div></section>
+<section class="content"><div class="wrap">
+<div class="section-head"><div class="eyebrow">FAQ</div><h2>Frequently asked questions.</h2></div>
+<div class="cards"><article class="card"><h3>Which NAC platforms are covered?</h3><p>The current portfolio includes Cisco ISE and Ivanti NAC.</p></article><article class="card"><h3>Can NAC work with an existing network?</h3><p>Integration depends on the network, identity sources, endpoints and selected platform. These are reviewed during scoping.</p></article></div>
+</div></section>
+<div class="wrap cta"><div><div class="eyebrow">LET'S TALK</div><h2>Let's discuss your requirements.</h2><p>Tell us about your environment, priorities and project goals. Our team will get back to you.</p></div><a class="btn btn-primary" href="/#contact">Contact NetSecWorks ↗</a></div>
+</main>
+<footer class="footer"><div class="wrap footer-inner">
+<a class="brand" href="/" aria-label="NetSecWorks home"><img src="/netsecworks-logo.png" alt="NetSecWorks Solutions"></a>
+<span>© <span id="year"></span> NetSecWorks Solutions. All rights reserved.</span>
+<div class="footer-links"><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a></div>
+<a href="mailto:contact@netsecworks.com">contact@netsecworks.com ↗</a>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
