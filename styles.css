@@ -82,3 +82,28 @@
     gap: 18px;
   }
 }
+
+.service-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+  color: #55bfff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.25s ease, gap 0.25s ease;
+}
+
+.service-more:hover {
+  color: #8bd8ff;
+  gap: 13px;
+}
+
+.service-more span {
+  transition: transform 0.25s ease;
+}
+
+.service-more:hover span {
+  transform: translate(2px, -2px);
+}
