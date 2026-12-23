@@ -58,3 +58,27 @@
     max-width: 230px !important;
   }
 }
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #9aabc1;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #48c8f4;
+}
+
+@media (max-width: 700px) {
+  .footer-inner {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+}
