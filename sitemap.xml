@@ -1,12 +1,45 @@
 
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://netsecworks.com/</loc>
   </url>
+
   <url>
     <loc>https://netsecworks.com/privacy.html</loc>
   </url>
+
   <url>
     <loc>https://netsecworks.com/terms.html</loc>
   </url>
+
+  <url>
+    <loc>https://netsecworks.com/network-security.html</loc>
+  </url>
+
+  <url>
+    <loc>https://netsecworks.com/enterprise-networking.html</loc>
+  </url>
+
+  <url>
+    <loc>https://netsecworks.com/application-delivery.html</loc>
+  </url>
+
+  <url>
+    <loc>https://netsecworks.com/network-access-control.html</loc>
+  </url>
+
+  <url>
+    <loc>https://netsecworks.com/enterprise-wireless.html</loc>
+  </url>
+
+  <url>
+    <loc>https://netsecworks.com/cloud-web-security.html</loc>
+  </url>
+
+  <url>
+    <loc>https://netsecworks.com/cloud-platforms.html</loc>
+  </url>
+
 </urlset>
